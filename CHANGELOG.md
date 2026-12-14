@@ -1,6 +1,12 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/rapidez/amasty-promo-banners/compare/4.0.1...master)
+[Unreleased changes](https://github.com/rapidez/amasty-promo-banners/compare/5.0.0...5.0.0)
+## [5.0.0](https://github.com/rapidez/amasty-promo-banners/releases/tag/5.0.0) - 2026-12-14
+
+### Changed
+
+- Update rapidez/core dependency (#19)
+
 ## [4.0.1](https://github.com/rapidez/amasty-promo-banners/releases/tag/4.0.1) - 2025-09-16
 
 ### Fixed
