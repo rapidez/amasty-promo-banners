@@ -1,6 +1,14 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/rapidez/amasty-promo-banners/compare/5.0.0...5.0.0)
+[Unreleased changes](https://github.com/rapidez/amasty-promo-banners/compare/5.0.1...5.0.1)
+## [5.0.1](https://github.com/rapidez/amasty-promo-banners/releases/tag/5.0.1) - 2026-12-16
+
+### Fixed
+
+- Vue 3 upgrade (#20)
+
+
+
 ## [5.0.0](https://github.com/rapidez/amasty-promo-banners/releases/tag/5.0.0) - 2026-12-14
 
 ### Changed
