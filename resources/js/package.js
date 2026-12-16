@@ -1,10 +1,6 @@
-function getBanners() {
-    return window.config?.category?.banners ?? {}
-}
-
 function getListingExtra(from, to) {
     let add = 0
-    Object.keys(getBanners()).forEach((indices) => {
+    Object.keys(window.config?.category?.banners ?? {}).forEach((indices) => {
         indices.split(',').forEach((index) => {
             if (!isNaN(index) && index <= to && index >= from) {
                 add++
@@ -25,7 +21,7 @@ function getListingCount(count, pageSize) {
 }
 
 function getAmongProductsBanner(count, pageSize) {
-    const banners = getBanners()
+    const banners = window.config?.category?.banners ?? {}
     const listingCount = getListingCount(count, pageSize)
     const key = Object.keys(banners).find((key) => key.split(',').find((splittedKey) => splittedKey - 1 == listingCount))
 
